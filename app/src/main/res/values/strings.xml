@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AE1ABPRO1</string>
+    <string name="titulo">Titulo</string>
+    <string name="descripcion">Descripcion</string>
+    <string name="fecha">Fecha</string>
+    <string name="registro">Registro</string>
+    <string name="proximo_registro">Próximo registro</string>
+    <string name="guardar_registro">Guardar Registro</string>
+</resources>
